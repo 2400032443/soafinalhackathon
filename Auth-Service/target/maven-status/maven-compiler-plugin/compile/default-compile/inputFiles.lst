@@ -1,0 +1,6 @@
+C:\Users\sjaga\OneDrive\Desktop\soa_project\Auth-Service\src\main\java\com\healthcare\eureka\AuthServiceApplication.java
+C:\Users\sjaga\OneDrive\Desktop\soa_project\Auth-Service\src\main\java\com\healthcare\eureka\controller\AuthController.java
+C:\Users\sjaga\OneDrive\Desktop\soa_project\Auth-Service\src\main\java\com\healthcare\eureka\entity\User.java
+C:\Users\sjaga\OneDrive\Desktop\soa_project\Auth-Service\src\main\java\com\healthcare\eureka\repository\UserRepository.java
+C:\Users\sjaga\OneDrive\Desktop\soa_project\Auth-Service\src\main\java\com\healthcare\eureka\security\JwtService.java
+C:\Users\sjaga\OneDrive\Desktop\soa_project\Auth-Service\src\main\java\com\healthcare\eureka\security\SecurityConfig.java
